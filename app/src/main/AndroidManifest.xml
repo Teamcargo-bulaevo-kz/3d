@@ -35,6 +35,20 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <!-- Frend Connect: голосовые команды этого приложения для ассистента Frend -->
+        <activity
+            android:name=".FrendConnectActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter>
+                <action android:name="com.frend.action.COMMAND" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data android:name="com.frend.capabilities" android:value='[{"command":"open","title":"Открыть Phone Vision","ui":true,"phrases":["открой фон вижн","открой phone vision","спроси про то что видишь","что я вижу камерой"]},{"command":"ar","title":"Режим 3D / дополненной реальности","ui":true,"phrases":["включи дополненную реальность","открой 3д режим","включи ar","открой ar режим"]},{"command":"track","title":"Отслеживание объектов","ui":true,"phrases":["отслеживай объекты","включи слежение за объектами","следи за предметом"]}]' />
+            <meta-data android:name="com.frend.about" android:value="Phone Vision — спроси о том, что видишь через камеру, закрепи объект в пространстве (AR) и отслеживай его." />
+        </activity>
     </application>
 
 </manifest>

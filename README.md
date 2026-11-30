@@ -195,3 +195,14 @@ The project is released under [AGPL-3.0](LICENSE). Bundled model weights and thi
 <div align="center">
   Built by <a href="https://github.com/t4rcisio">t4rcisio</a> · <a href="https://www.linkedin.com/in/t4rcisio/">Connect on LinkedIn</a>
 </div>
+
+## Frend Connect — голосовые команды через ассистента Frend
+
+Приложение подключено к ассистенту [Frend](https://github.com/Teamcargo-bulaevo-kz/Frend): он сам находит его на телефоне, знает его команды и выполняет их голосом.
+Вход — невидимый экран `FrendConnectActivity` (действие `com.frend.action.COMMAND`, extra `command`), список команд — в `AndroidManifest.xml` (`com.frend.capabilities`).
+
+| Команда | Что делает | Как попросить |
+|---|---|---|
+| `open` | Открыть Phone Vision | открой фон вижн |
+| `ar` | Режим 3D / дополненной реальности | включи дополненную реальность |
+| `track` | Отслеживание объектов | отслеживай объекты |
